@@ -144,8 +144,8 @@ Whether you're researching precedents, analyzing judgments, or studying case law
 
 ### **Step 1: Clone the Repository**
 ```bash
-git clone [https://github.com/yourusername/nyayadeep.git](https://github.com/Amrutha-K-2004/Nyayadeep.git)
-cd nyayadeep
+git clone [https://github.com/Amrutha-K-2004/Nyayadeep.git]
+cd Nyayadeep
 ```
 
 ### **Step 2: Install Dependencies**
@@ -264,34 +264,6 @@ We welcome contributions from the community! Here's how you can help:
    - Fix typos or clarify explanations
    - Add examples or tutorials
 
-### **Development Setup**
-```bash
-# Fork and clone the repo
-git clone https://github.com/yourusername/nyayadeep.git
-
-# Create a new branch
-git checkout -b feature/your-feature-name
-
-# Make changes and commit
-git add .
-git commit -m "Add: your feature description"
-
-# Push and create PR
-git push origin feature/your-feature-name
-```
-
-### **Code Style**
-- Follow PEP 8 guidelines
-- Add comments for complex logic
-- Write descriptive commit messages
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License** - see the LICENSE file for details.
-
----
 
 ## 🙏 Acknowledgments
 
