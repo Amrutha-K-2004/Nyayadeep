@@ -1,0 +1,6 @@
+venv/
+package.json
+package-lock.json
+sample.js
+node_modules/
+.env
