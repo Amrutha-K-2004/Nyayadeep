@@ -109,20 +109,6 @@ Whether you're researching precedents, analyzing judgments, or studying case law
 
 ---
 
-## 🔄 How It Works
-
-```mermaid
-graph LR
-    A[User Input] --> B[Search Indian Kanoon API]
-    B --> C[Download Case Document]
-    C --> D[Clean & Structure Text]
-    D --> E[Generate Embeddings]
-    E --> F[User Query]
-    F --> G[Find Relevant Chunks]
-    G --> H[GPT-4 Response]
-    H --> I[Display Answer]
-```
-
 ### **User Flow:**
 
 1️⃣ **Case Selection**  
@@ -158,7 +144,7 @@ graph LR
 
 ### **Step 1: Clone the Repository**
 ```bash
-git clone https://github.com/yourusername/nyayadeep.git
+git clone [https://github.com/yourusername/nyayadeep.git](https://github.com/Amrutha-K-2004/Nyayadeep.git)
 cd nyayadeep
 ```
 
@@ -319,15 +305,13 @@ This project is licensed under the **MIT License** - see the LICENSE file for de
 ## 📧 Contact
 
 For questions, suggestions, or collaboration:
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-- 🐦 Twitter: [@yourhandle](https://twitter.com/yourhandle)
+- 📧 Email: kamathamrutha27@gmail.com
 
 ---
 
 <div align="center">
 
-**Made with ❤️ for the Legal Community**
+**Made with ❤️ for the Dev Community**
 
 ⭐ Star this repo if you find it helpful!
 
