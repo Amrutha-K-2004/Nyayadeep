@@ -144,7 +144,7 @@ Whether you're researching precedents, analyzing judgments, or studying case law
 
 ### **Step 1: Clone the Repository**
 ```bash
-git clone [https://github.com/Amrutha-K-2004/Nyayadeep.git]
+git clone https://github.com/Amrutha-K-2004/Nyayadeep.git
 cd Nyayadeep
 ```
 
